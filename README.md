@@ -1,7 +1,7 @@
 # 🏛️ CRUD TGR Material - Tesorería General de la República
 
 <div align="center">
-  <img src="https://github.com/user-attachments/assets/your-image-id" alt="TGR Login Interface" width="400">
+  <img src="https://github.com/user-attachments/assets/ee1a9c38-dedb-4b5e-ac4d-c7bbade1aaf5" alt="TGR Login Interface" width="400">
   
   <p><em>Sistema de gestión de usuarios para la Tesorería General de la República</em></p>
 </div>
